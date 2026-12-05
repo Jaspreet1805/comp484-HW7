@@ -76,7 +76,13 @@ header h1, header h2 {
 }
 
 .profile-img {
+    width: 27%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
     border-radius: 50%;
+    padding: 0;
+    margin-right: 3%;
+    min-height: 0;
 }
 
 footer {
@@ -99,6 +105,15 @@ footer a {
 ------------------------------------*/
 .work {
     background-color: #FFFFFF;
+}
+
+.work .column-narrow {
+    clear: both;
+}
+
+.work .column-narrow h3,
+.work .column-wide > p:first-child {
+    margin-top: 0;
 }
 
 /* Education
